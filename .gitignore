@@ -9,9 +9,11 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-# Environment variables
+# Environment variables and secrets
 .env
 .env.*
+*.secret
+secrets.json
 
 # VS Code settings
 .vscode/
@@ -22,6 +24,7 @@ Thumbs.db
 
 # Logs
 *.log
+logs/
 
 # Test and coverage reports
 htmlcov/
@@ -41,10 +44,20 @@ dist/
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
 
-# Migrations (if using Django)
+# Flask/Django migrations
 migrations/
 
-# Node modules (if using JS/TS)
+# Node modules and build
 node_modules/
+npm-debug.log*
+yarn-error.log*
+frontend/build/
 
+# Docker artifacts
 docker-compose.yml
+Dockerfile
+*.pid
+
+# Misc
+*.sqlite3
+*.db
