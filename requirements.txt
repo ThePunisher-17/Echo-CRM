@@ -1,0 +1,42 @@
+# Core framework
+flask
+flask-cors
+python-dotenv
+
+# Database
+sqlalchemy
+flask-sqlalchemy
+alembic
+
+# Redis / Queue
+redis
+rq
+
+# Async support
+aiohttp
+asyncio
+
+# AI / LLM integration
+openai
+ollama  # if you use local ollama integration
+langchain
+tiktoken
+
+# Voice & Speech
+gTTS
+pyttsx3
+whisper
+
+# Testing & Dev
+pytest
+pytest-asyncio
+httpx
+
+# Utilities
+faker
+python-dateutil
+
+# Optional (depending on models/services in app.services)
+requests
+pydantic
+
